@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steam 账号注册保姆级教程</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-slate-900 text-slate-200 font-sans leading-relaxed">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-700 py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-400 flex items-center gap-2">
+                <i class="fa-brands fa-steam"></i> SteamGuide
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#prepare" class="hover:text-blue-400 transition">准备工作</a>
+                <a href="#steps" class="hover:text-blue-400 transition">注册步骤</a>
+                <a href="#faq" class="hover:text-blue-400 transition">常见问题</a>
+                <a href="#tips" class="hover:text-blue-400 transition">安全建议</a>
+            </div>
+            <a href="https://store.steampowered.com/join/" target="_blank" class="bg-blue-600 hover:bg-blue-500 text-white px-4 py-2 rounded-lg text-sm font-bold transition">立即注册</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative py-20 px-6 overflow-hidden">
+        <div class="absolute inset-0 bg-blue-600/10 blur-3xl rounded-full -top-20 -left-20 w-96 h-96"></div>
+        <div class="absolute inset-0 bg-purple-600/10 blur-3xl rounded-full -bottom-20 -right-20 w-96 h-96"></div>
+        
+        <div class="container mx-auto text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-6">
+                Steam 账号注册 <span class="text-blue-500">保姆级教程</span>
+            </h1>
+            <p class="text-lg text-slate-400 max-w-2xl mx-auto mb-10">
+                无需复杂操作，跟随本指南，在 5 分钟内拥有你的 Steam 账号，开启海量游戏世界。
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#steps" class="bg-blue-600 hover:bg-blue-500 text-white px-8 py-3 rounded-full font-bold text-lg transition transform hover:scale-105">
+                    开始学习步骤
+                </a>
+                <a href="#faq" class="bg-slate-800 hover:bg-slate-700 text-white px-8 py-3 rounded-full font-bold text-lg transition border border-slate-600">
+                    查看常见问题
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Prerequisites Section -->
+    <section id="prepare" class="py-20 bg-slate-800/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">第一步：准备工作</h2>
+                <p class="text-slate-400">在开始注册之前，请确保你已经准备好以下内容</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-blue-500 transition group">
+                    <div class="w-12 h-12 bg-blue-500/20 text-blue-400 rounded-lg flex items-center justify-center mb-6 text-2xl group-hover:bg-blue-500 group-hover:text-white transition">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">稳定邮箱</h3>
+                    <p class="text-slate-400 text-sm">
+                        建议使用 <span class="text-blue-400">Gmail, Outlook 或 QQ邮箱</span>。确保邮箱能正常接收外部邮件，因为你需要通过它验证身份。
+                    </p>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-blue-500 transition group">
+                    <div class="w-12 h-12 bg-blue-500/20 text-blue-400 rounded-lg flex items-center justify-center mb-6 text-2xl group-hover:bg-blue-500 group-hover:text-white transition">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">稳定的网络</h3>
+                    <p class="text-slate-400 text-sm">
+                        请确保网络环境流畅。如果你在注册过程中遇到“无法连接”或“验证码加载失败”，请尝试切换网络或重启浏览器。
+                    </p>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-blue-500 transition group">
+                    <div class="w-12 h-12 bg-blue-500/20 text-blue-400 rounded-lg flex items-center justify-center mb-6 text-2xl group-hover:bg-blue-500 group-hover:text-white transition">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">安全意识</h3>
+                    <p class="text-slate-400 text-sm">
+                        请记住，Steam 官方绝不会通过邮件要求你提供密码。请准备一个强密码（包含字母、数字和特殊字符）。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step-by-Step Guide -->
+    <section id="steps" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">第二步：注册详细流程</h2>
+                <p class="text-slate-400">跟着下面的步骤操作，快速完成注册</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto space-y-12">
+                <!-- Step 1 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">1</div>
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 flex-grow">
+                        <h3 class="text-xl font-bold text-white mb-4">访问注册页面</h3>
+                        <p class="text-slate-400 mb-4">
+                            打开浏览器，访问 Steam 官方注册地址：<br>
+                            <a href="https://store.steampowered.com/join/" target="_blank" class="text-blue-400 underline break-all">https://store.steampowered.com/join/</a>
+                        </p>
+                        <div class="bg-slate-700 rounded-lg p-4 text-xs text-slate-300 italic">
+                            💡 提示：如果页面无法打开，请检查网络连接或清除浏览器缓存。
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">2</div>
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 flex-grow">
+                        <h3 class="text-xl font-bold text-white mb-4">填写邮箱并验证</h3>
+                        <p class="text-slate-400 mb-4">
+                            在页面中输入你的邮箱地址，并再次输入一遍进行确认。勾选“我不是机器人”验证码。
+                        </p>
+                        <ul class="list-disc list-inside text-slate-400 text-sm space-y-2 mb-4">
+                            <li>输入正确的电子邮箱</li>
+                            <li>完成 Google reCAPTCHA 验证</li>
+                            <li>点击 <span class="text-blue-400 font-medium">“继续”</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">3</div>
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 flex-grow">
+                        <h3 class="text-xl font-bold text-white mb-4">验证邮箱</h3>
+                        <p class="text-slate-400 mb-4">
+                            Steam 会向你的邮箱发送一封验证邮件。此时<strong>不要关闭注册页面</strong>，直接切换到邮箱窗口打开邮件，点击 <span class="text-blue-400 font-medium">“验证我的电子邮件地址”</span>。
+                        </p>
+                        <div class="bg-slate-700 rounded-lg p-4 text-xs text-slate-300 italic">
+                            ⚠️ 如果没收到邮件，请检查“垃圾邮件”文件夹。
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-xl">4</div>
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 flex-grow">
+                        <h3 class="text-xl font-bold text-white mb-4">创建账户名与密码</h3>
+                        <p class="text-slate-400 mb-4">
+                            回到注册页面，设置你的 <span class="text-blue-400 font-medium">Steam 账户名</span> 和 <span class="text-blue-400 font-medium">密码</span>。
+                        </p>
+                        <ul class="list-disc list-inside text-slate-400 text-sm space-y-2">
+                            <li><strong>账户名：</strong> 这是你登录时使用的 ID，不是游戏内昵称，且一旦创建无法更改。</li>
+                            <li><strong>密码：</strong> 建议 8 位以上，包含大写字母、数字和符号。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-slate-800/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">常见问题解答</h2>
+                <p class="text-slate-400">解决你在注册过程中遇到的难题</p>
+            </div>
+
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="faq-item bg-slate-800 border border-slate-700 rounded-xl overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left font-bold text-white flex justify-between items-center hover:bg-slate-700 transition" onclick="toggleFaq(this)">
+                        <span>为什么显示“由于请求过多，请稍后再试”？</span>
+                        <i class="fa-solid fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 py-4 text-slate-400 text-sm border-t border-slate-700">
+                        这通常是因为你的 IP 地址有过多注册请求。请尝试：<br>
+                        1. 切换网络（如从 WiFi 切换到手机热点）。<br>
+                        2. 使用浏览器的“无痕模式”重新尝试。<br>
+                        3. 等待 24 小时后再试。
+                    </div>
+                </div>
+
+                <div class="faq-item bg-slate-800 border border-slate-700 rounded-xl overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left font-bold text-white flex justify-between items-center hover:bg-slate-700 transition" onclick="toggleFaq(this)">
+                        <span>验证码一直加载不出来怎么办？</span>
+                        <i class="fa-solid fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 py-4 text-slate-400 text-sm border-t border-slate-700">
+                        这通常是由于网络环境无法访问 Google 的验证服务。请确保你的网络能够顺畅访问国际互联网，或者尝试更换浏览器（推荐使用 Chrome 或 Edge）。
+                    </div>
+                </div>
+
+                <div class="faq-item bg-slate-800 border border-slate-700 rounded-xl overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left font-bold text-white flex justify-between items-center hover:bg-slate-700 transition" onclick="toggleFaq(this)">
+                        <span>账户名被占用怎么办？</span>
+                        <i class="fa-solid fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 py-4 text-slate-400 text-sm border-t border-slate-700">
+                        Steam 账户名是全球唯一的。如果提示被占用，请尝试在名字后面加上随机数字或特殊组合。
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section id="tips" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="bg-gradient-to-br from-blue-600 to-purple-700 rounded-3xl p-8 md:p-12 text-center text-white shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-10 text-9xl">
+                    <i class="fa-brands fa-steam"></i>
+                </div>
+                <h2 class="text-3xl font-bold mb-6">注册成功后的关键建议</h2>
+                <div class="grid md:grid-cols-2 gap-6 text-left max-w-4xl mx-auto">
+                    <div class="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/20">
+                        <h4 class="font-bold mb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-shield-check text-green-400"></i> 开启 Steam 令牌
+                        </h4>
+                        <p class="text-sm text-blue-100">下载 Steam 手机 App 并绑定手机号，开启 Steam Guard 令牌，防止账号被盗。</p>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm p-6 rounded-xl border border-white/20">
+                        <h4 class="font-bold mb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-info text-yellow-400"></i> 注意区域选择
+                        </h4>
+                        <p class="text-sm text-blue-100">注册时请选择你所在的真实地区。随意跨区可能会导致账号被封禁或无法支付。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-slate-800 text-center text-slate-500 text-sm">
+        <div class="container mx-auto px-6">
+            <p>&copy; 2026 SteamGuide. 本站为非官方教程指南，旨在帮助用户快速上手。</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a146042eef1e8448',t:'MTc4MjkxNTI1OA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
